@@ -1,0 +1,656 @@
+body {
+    margin: 0;
+    
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000
+}
+
+/* Navbar */
+.navbar {
+    background-color:#F8FAFC ;
+}
+
+.navv {
+    background-color: #FFFFFF;
+    border-radius: 50px;
+    padding: 15px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+.navbar-brand {
+    color: #1E293B !important;
+    font-size: 2rem !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* PATEL text */
+.text {
+    color: #2563EB;
+}
+
+/* Nav Links */
+.nav-link {
+    color: #1E293B !important;
+    font-size: 1.1rem !important;
+    font-weight: 500;
+    margin-left: 15px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Active Link */
+.text2 {
+    color: #2563EB !important;
+    font-weight: 600;
+}
+
+/* Hover */
+.nav-link:hover {
+    color: #2563EB !important;
+}
+
+/* Underline Animation */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    bottom: -2px;
+    width: 0;
+    height: 3px;
+    background: #38BDF8;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 75%;
+}
+
+.hero {
+    background-color:  #F8FAFC ;
+    padding: 80px 40px;
+}
+
+/* Hello I'm */
+.hero p {
+    color: #1E293B;
+}
+
+/* Main Heading */
+.hero h1 {
+    color: #1E293B;
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+/* Jensi */
+.text {
+    color: #2563EB;
+}
+
+/* Frontend Developer */
+#typing {
+    color: #38BDF8;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+/* Description */
+.hero .fs-5 {
+    color: #475569;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+/* Hire Me Button */
+.btn1 {
+    background-color: #2563EB;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn1:hover {
+    background-color: #1D4ED8;
+}
+
+/* Download CV Button */
+.btn2 {
+    background-color: #FFFFFF;
+    padding: 12px 28px;
+    border: 2px solid #2563EB;
+    border-radius: 8px;
+    color: #2563EB;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn2:hover {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}
+
+/* Social Icons */
+.icon {
+    color: #1E293B;
+    padding-top: 30px;
+    font-size: 1.4rem;
+}
+
+.icon i {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icon i:hover {
+    color: #2563EB;
+}
+
+/* Image */
+.imag {
+    border: 5px solid #38BDF8;
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+}
+
+/*about*/
+
+.about{
+    padding: 100px 40px;
+    background: #F8FAFC;
+}
+
+/* One Main Card */
+
+.about-card{
+    background-color: #F8FAFC;
+    padding: 35px;
+    border-radius: 30px;
+}
+
+
+
+/* Image */
+
+.imagg{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+
+    border-radius: 25px;
+  
+}
+
+/* Heading */
+
+.about-card h3{
+    color: #2563EB;
+    font-size: 2rem;
+}
+
+/* Text */
+
+.about-card p{
+    color: #334155;
+    line-height: 1.9;
+}
+
+/* Button */
+
+.about-card .btn1{
+    background: #2563EB;
+    color: white;
+
+    border: none;
+
+    padding: 12px 28px;
+
+    border-radius: 10px;
+}
+
+/* Heading */
+.title {
+    color: #1E293B;
+    text-align: center;
+    position: relative;
+    display: inline-block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.title::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -12px;
+    width: 180px;
+    height: 4px;
+    background: #38BDF8;
+    border-radius: 10px;
+}
+
+
+/* Skills Section */
+.skill {
+    padding: 80px 40px;
+    background-color: #F8FAFC;
+}
+
+/* Skills Image */
+.images {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* Skill Card */
+.card1 {
+    background-color: #FFFFFF;
+    padding: 30px 20px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+/* Hover Effect */
+.card1:hover {
+    transform: translateY(-10px);
+    border-color: #38BDF8;
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.15);
+}
+
+/* Skill Name */
+.card1 h4 {
+    color: #1E293B;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/*project*/
+
+.project {
+    padding: 80px 40px;
+}
+
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    height: 350px;
+    border-radius: 20px !important;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(37,99,235,0.15);
+}
+
+.card-img1 {
+    width: 100%;
+    height: 220px;
+    object-fit: contain; 
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius-top : 20px ;
+
+}
+
+.card-body {
+    position: static;
+    opacity: 1;
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-title {
+    color: #2563EB !important;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.btn1 {
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.btn1:hover {
+    background: #1d4ed8;
+}
+
+
+/* Contact Section */
+
+.contact{
+    padding: 80px 40px;
+    background-color: #F8FAFC;
+}
+
+/* Contact Card */
+
+.contect-section {
+    padding: 60px 40px;
+}
+
+.card3{
+   background-color: #F8FAFC;
+    border: none !important;
+    border-radius: 20px;
+    padding: 25px !important;
+    word-break: break-word;
+    transition: all 0.4s ease;
+}
+
+
+.textt{
+    color: #2563EB !important;
+}
+
+.card3 h5,
+.card3 h4{
+    color: #1E293B;
+    font-weight: 700;
+}
+
+.card3 p{
+    color: #475569 !important;
+}
+
+/* Form */
+
+.form-control{
+    border: 1px solid #cbd5e1;
+    padding: 12px 15px;
+    border-radius: 12px;
+    color: #1E293B;
+}
+
+.form-control:focus{
+    border-color: #2563EB;
+    box-shadow: 0 0 10px rgba(37,99,235,0.15);
+}
+
+textarea{
+    resize: none;
+}
+
+.btn-send{
+    background: #2563EB;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-send:hover{
+    background: #1d4ed8;
+}
+
+.error{
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.success{
+    color: green;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Footer */
+
+footer{
+    background: linear-gradient(135deg, #1E293B, #2563EB);
+    color: white;
+    padding: 40px 0;
+}
+
+/* Name */
+
+footer h5{
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Text */
+
+footer p{
+    color: rgba(255,255,255,0.85);
+}
+
+/* Icons */
+
+footer i{
+    font-size: 26px;
+    transition: all 0.3s ease;
+}
+
+footer a{
+    color: white;
+}
+
+footer i:hover{
+    color: #38BDF8;
+    transform: translateY(-5px);
+}
+
+
+/* Experience Card */
+
+.experience {
+    padding: 60px 40px;
+}
+
+.exp-card{
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border-left: 5px solid #2563EB;
+    transition: all 0.4s ease;
+    height: 100%;
+}
+
+.exp-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.15);
+}
+
+/* Job Title */
+
+.exp-card h4{
+    color: #2563EB;
+    margin-bottom: 12px;
+}
+
+/* Company Name */
+
+.exp-card p{
+    color: #1E293B;
+    line-height: 1.7;
+}
+
+/* Date */
+
+.exp-card small{
+    color: #64748B !important;
+}
+
+/* ==========================
+   SECTION HIGHLIGHT
+========================== */
+
+.hero{
+    background: #F8FAFC;
+}
+
+.about{
+    background: #FFFFFF;
+  
+}
+
+.skill{
+    background: #F8FAFC;
+  
+}
+
+.project{
+    background: #FFFFFF;
+  
+}
+
+.experience{
+    background: #F8FAFC;
+   
+}
+
+.contect-section{
+    background: #FFFFFF;
+   
+}
+
+
+
+/* ==========================
+   SECTION SHADOW
+========================== */
+
+.about,
+.skill,
+.project,
+.experience,
+.contect-section{
+    box-shadow: inset 0 1px 0 rgba(37,99,235,0.08);
+}
+
+/* Scroll To Top Button */
+
+#topBtn{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #2563EB;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(37,99,235,0.3);
+}
+
+#topBtn:hover{
+    background: #1D4ED8;
+    transform: translateY(-5px);
+}
+
+
+/* Dark Mode */
+
+
+.dark-mode .navv,
+.dark-mode .navbar,
+.dark-mode .hero,
+.dark-mode .about,
+.dark-mode .skill,
+.dark-mode .project,
+.dark-mode .experience,
+.dark-mode .contect-section {
+    background: #0F172A !important;
+}
+
+
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6,
+.dark-mode p,
+.dark-mode .nav-link,
+.dark-mode .navbar-brand {
+    color: white !important;
+}
+
+.dark-mode .card-body,
+.dark-mode .card1,
+.dark-mode .card3,
+.dark-mode .card4,
+.dark-mode .about-card,
+.dark-mode .exp-card {
+    background: #1E293B !important;
+}
+
+.dark-mode  .card-title {
+color: #2563EB !important;
+}
+
+.dark-mode .card-text,
+.dark-mode .card3 p,
+.dark-mode .exp-card p {
+    color: #CBD5E1 !important;
+}
+
+.dark-mode  .card-body p {
+    color:white !important;
+}
+
+.btn3 {
+    margin-right: 50px;
+        background-color: #2563EB;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.dark-mode .icon {
+    color: white;
+}
+
+.dark-mode .btn3 {
+    background-color: white;
+    color: #2563EB;
+}
+
